@@ -1,4 +1,6 @@
-.pi/
 node_modules/
 .env
 .DS_Store
+.pi/
+server.log
+__pycache__/
